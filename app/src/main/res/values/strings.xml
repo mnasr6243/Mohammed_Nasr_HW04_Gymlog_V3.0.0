@@ -4,4 +4,7 @@
     <string name="enter_an_excercise">Enter an Excercise</string>
     <string name="weight">weight</string>
     <string name="enter_a_weight">Enter a Weight</string>
+    <string name="enter_reps">Enter Reps</string>
+    <string name="reps">Reps</string>
+    <string name="log">Log!</string>
 </resources>
