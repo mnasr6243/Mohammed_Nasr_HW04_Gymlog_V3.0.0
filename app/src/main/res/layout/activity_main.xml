@@ -20,12 +20,46 @@
 
     <TextView
         android:id="@+id/excerciseLabelTextView"
-        android:layout_width="80dp"
-        android:layout_height="wrap_content"
+        android:layout_width="110dp"
+        android:layout_height="34dp"
         android:layout_marginStart="16dp"
         android:layout_marginTop="8dp"
         android:text="@string/excercise"
+        android:textSize="24sp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/logDisplayTextView" />
+
+    <EditText
+        android:id="@+id/excerciseInputEditText"
+        android:layout_width="273dp"
+        android:layout_height="39dp"
+        android:layout_marginStart="8dp"
+        android:hint="@string/enter_an_excercise"
+        android:inputType="textAutoComplete"
+        android:padding="8dp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/excerciseLabelTextView"
+        app:layout_constraintStart_toEndOf="@id/excerciseLabelTextView" />
+
+    <TextView
+        android:id="@+id/weightLabelTextView"
+        android:layout_width="110dp"
+        android:layout_height="34dp"
+        android:layout_marginStart="16dip"
+        android:layout_marginTop="8dp"
+        android:text="@string/weight"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/excerciseLabelTextView" />
+
+    <EditText
+        android:id="@+id/weightInputEditText"
+        android:layout_width="273dp"
+        android:layout_height="39dp"
+        android:layout_marginStart="8dp"
+        android:hint="@string/enter_a_weight"
+        android:inputType="number|numberDecimal"
+        android:padding="8dp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/weightLabelTextView"
+        app:layout_constraintStart_toEndOf="@id/weightLabelTextView" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

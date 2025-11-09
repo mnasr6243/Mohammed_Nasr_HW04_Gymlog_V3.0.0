@@ -1,4 +1,7 @@
 <resources>
     <string name="app_name">HW04_Gymlog_V3.0.0</string>
     <string name="excercise">Excercise</string>
+    <string name="enter_an_excercise">Enter an Excercise</string>
+    <string name="weight">weight</string>
+    <string name="enter_a_weight">Enter a Weight</string>
 </resources>
