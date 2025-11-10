@@ -23,6 +23,8 @@ public class MainActivity extends AppCompatActivity {
     String mExcercise = "";
     double mWeight = 0.0;
     int mReps = 0;
+    // TODO: Add login information
+    int loggedInUserId = -1;
 
 
     @Override
@@ -43,13 +45,20 @@ public class MainActivity extends AppCompatActivity {
                 updateDisplay();
             }
         });
+
+        binding.excerciseInputEditText.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                updateDisplay();
+            }
+        });
     }
 
     private void insertGymLogRecord(){
         if (mExcercise.isEmpty()){
             return;
         }
-        GymLog log = new GymLog(mExcercise,mWeight,mReps);
+        GymLog log = new GymLog(mExcercise,mWeight,mReps, loggedInUserId);
         repository.insertGymLog(log);
     }
 
